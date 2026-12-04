@@ -1,0 +1,49 @@
+# Datasets, model artifacts, and generated output
+data/*
+models/*
+output/*
+# Allow the evaluation charts and comparison table to be committed
+!output/class_distribution.png
+!output/sample_images.png
+!output/ann_training_history.png
+!output/cnn_training_history.png
+!output/confusion_matrices.png
+!output/model_comparison.png
+!output/test_predictions.png
+!output/model_comparison.csv
+*.h5
+*.keras
+*.hdf5
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+
+# Python environments, caches, and build artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

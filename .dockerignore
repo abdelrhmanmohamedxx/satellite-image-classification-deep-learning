@@ -1,0 +1,4 @@
+# Keep everything except the dependency list out of the build context.
+**
+!requirements.txt
+!Dockerfile
